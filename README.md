@@ -75,3 +75,4 @@ The script `scripts/finalize_outputs.R` regenerates the final annotation table, 
 ## Data Source
 
 GEO: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE163121
+![Cluster composition by donor](results/figures/cluster_composition_by_donor.png)
