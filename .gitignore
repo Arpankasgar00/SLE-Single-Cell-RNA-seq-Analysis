@@ -1,0 +1,5 @@
+data/raw/
+GSE163121_RAW.tar
+data/processed/*.rds
+.Rhistory
+.Rproj.user/
